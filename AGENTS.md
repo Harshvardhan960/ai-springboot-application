@@ -25,5 +25,3 @@ We are learning by building an AI Meeting-to-Delivery Tracker for small software
 - Include practical steps and exact locations where useful: repository paths, IntelliJ menus/configurations, terminal directory, or database commands. State the expected result so the steps can be repeated.
 - Keep answers accurate and based on what we actually did.
 - Never include passwords, API keys, or other secrets.
-
-added temp text to test commit
